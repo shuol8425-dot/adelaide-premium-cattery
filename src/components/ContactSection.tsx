@@ -218,6 +218,15 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                 className="p-6 sm:p-8 rounded-2xl bg-white border border-[#E8DFD8] shadow-xs space-y-5"
                 noValidate
               >
+<div className="p-3 rounded-lg bg-amber-50 border border-amber-200 text-sm text-amber-900">
+  <strong>Demo Form Only</strong>
+  <p>
+    This form is for educational demonstration purposes only.
+    Please do not enter real personal information.
+    No enquiry will be sent or stored externally.
+  </p>
+</div>
+
                 <div className="flex items-center justify-between pb-2 border-b border-[#F0E6DC]">
                   <h3 className="text-lg font-bold text-[#382A22] font-display">
                     Kitten Adoption & General Enquiry Form
