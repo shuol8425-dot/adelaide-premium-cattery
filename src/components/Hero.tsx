@@ -38,7 +38,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreKittens, onOpenEnquiry }) =
                 onClick={onExploreKittens}
                 className="px-6 py-3.5 bg-[#5A4232] hover:bg-[#433124] text-white text-sm sm:text-base font-semibold rounded-lg shadow-sm hover:shadow transition-all flex items-center justify-center gap-2 cursor-pointer active:scale-95"
               >
-                <span>View Kitten Profiles</span>
+                <span>Explore Ragdoll & British Shorthair Kittens</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
 
