@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Navbar } from './components/Navbar.tsx';
 import { Hero } from './components/Hero.tsx';
 import { AboutUs } from './components/AboutUs.tsx';
@@ -26,6 +26,20 @@ export default function App() {
     }
     scrollToSection('contact');
   };
+useEffect(() => {
+  const timer = window.setTimeout(() => {
+    const sectionId = window.location.hash.slice(1);
+
+    if (sectionId) {
+      document.getElementById(sectionId)?.scrollIntoView({
+        behavior: 'auto',
+        block: 'start',
+      });
+    }
+  }, 500);
+
+  return () => window.clearTimeout(timer);
+}, []);
 
   return (
     <div className="min-h-screen flex flex-col bg-[#FAF7F2] text-[#3D322A]">
