@@ -180,7 +180,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
 
                 <div className="space-y-2">
                   <div className="text-xs font-bold uppercase tracking-wider text-[#7A5B45]">
-                    Enquiry Received Successfully
+                    Demo Submission Successful
                   </div>
                   <h3 className="text-2xl font-bold text-[#382A22] font-display">
                     Thank You, {formData.name}!
@@ -200,7 +200,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                 </div>
 
                 <p className="text-xs text-[#7A6455] max-w-md mx-auto">
-                  A confirmation summary has been logged. Our Adelaide adoption coordinator will respond to your phone or email within 24 to 48 business hours.
+                 This is a demonstration only. No enquiry has been sent or stored externally, and no one will contact you.
                 </p>
 
                 <div className="pt-2">
