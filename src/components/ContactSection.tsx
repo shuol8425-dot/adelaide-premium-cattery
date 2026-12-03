@@ -425,9 +425,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                       </span>
                     )}
                   </button>
-                  <p className="text-[11px] text-[#7A6455] text-center mt-2.5">
-                    Demo only. Please use fictional information. No data is sent or stored externally.
-              </form>
+                  
+<p className="text-[11px] text-[#7A6455] text-center mt-2.5">
+  Demo only. Please use fictional information. No data is sent or stored externally.
+</p>
+</div>
+</form>
+
             )}
           </div>
         </div>
